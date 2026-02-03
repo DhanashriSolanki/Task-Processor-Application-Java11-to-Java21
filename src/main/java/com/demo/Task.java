@@ -3,11 +3,11 @@ package com.demo;
 /**
  * Task model class - Java 11 Style
  * Uses traditional class with getters/setters
- * 
+ *
  * MIGRATION: In Java 17+, convert to Record
  */
 public class Task {
-    
+
     private int id;
     private String name;
     private int duration;
