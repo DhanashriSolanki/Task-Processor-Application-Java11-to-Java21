@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demo.TaskProcessorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-02-03T06:03:38.304Z" hostname="LN4DBN0D9DA846" time="2.081">
+  <properties/>
+  <testcase name="testSingleTask" classname="com.demo.TaskProcessorTest" time="1.057"/>
+  <testcase name="testMultipleTasks" classname="com.demo.TaskProcessorTest" time="1.022"/>
+  <system-out><![CDATA[
+[SETUP] Creating TaskProcessor (Java 11 - Platform Threads)
+
+--- TEST: Single Task Processing ---
+Created: Task #1 [Test Task] - PENDING
+  Processing: Test Task on [Test worker]
+Result: Task #1 [Test Task] - COMPLETED
+✓ PASSED
+[CLEANUP] Shutting down
+
+
+[SETUP] Creating TaskProcessor (Java 11 - Platform Threads)
+
+--- TEST: Multiple Tasks Processing ---
+
+[Java 11] Processing 3 tasks with 3 platform threads...
+
+  Processing: Task B on [pool-2-thread-2]
+  Processing: Task C on [pool-2-thread-3]
+  Processing: Task A on [pool-2-thread-1]
+
+Completed in 1009 ms
+✓ PASSED - All 3 tasks completed
+[CLEANUP] Shutting down
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
