@@ -1,0 +1,32 @@
+
+=[SETUP] Creating TaskProcessor (Java 17 - Platform Threads)
+
+&--- TEST: Single Task Processing ---
+(Created: Task #1 [Test Task] - PENDING
+*  Processing: Test Task on [Test worker]
+)Result: Task #1 [Test Task] - COMPLETED
+âœ“ PASSED
+[CLEANUP] Shutting down
+
+
+=[SETUP] Creating TaskProcessor (Java 17 - Platform Threads)
+
+--- TEST: Record Creation ---
++âœ“ PASSED - Record created correctly
+[CLEANUP] Shutting down
+
+
+=[SETUP] Creating TaskProcessor (Java 17 - Platform Threads)
+
+)--- TEST: Multiple Tasks Processing ---
+
+8[Java 17] Processing 3 tasks with 3 platform threads...
+
++  Processing: Task A on [pool-3-thread-1]
++  Processing: Task B on [pool-3-thread-2]
++  Processing: Task C on [pool-3-thread-3]
+
+Completed in 1014 ms
+(âœ“ PASSED - All 3 tasks completed
+[CLEANUP] Shutting down
+
