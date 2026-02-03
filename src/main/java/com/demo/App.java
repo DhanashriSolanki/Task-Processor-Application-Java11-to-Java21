@@ -4,13 +4,14 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-//added check line 1
+
 public class App {
 
     public static void main(String[] args) {
         System.out.println("==========================================");
         System.out.println("  TASK PROCESSOR - Java " + System.getProperty("java.version"));
-        System.out.println("  Version: Java 11");
+        System.out.println("  Version: Java 17 (Intermediate)");
+        System.out.println("Features added: Records, Junit 5")
         System.out.println("==========================================\n");
 
         Scanner scanner = new Scanner(System.in);
